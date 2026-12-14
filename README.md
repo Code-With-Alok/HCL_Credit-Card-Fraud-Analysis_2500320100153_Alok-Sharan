@@ -194,10 +194,10 @@ Run the scripts in Oracle SQL Developer / SQL*Plus in order:
 3. `sql/oracle_views.sql`
 4. `sql/oracle_queries.sql` (includes 12 analytical queries + `SP_HIGH_RISK_CARD_AUDIT` PL/SQL procedure)
 
-### Deploying Streamlit App to Streamlit Community Cloud
-1. Push this repository (including `data/clean/` and `reports/` small CSVs, which are all Git-friendly) to your GitHub account (`Code-With-Alok`).
-2. Visit [share.streamlit.io](https://share.streamlit.io), click **New app**, select your repository and branch (`main`), and set **Main file path** to `app/streamlit_app.py`.
-3. Click **Deploy** — Streamlit Cloud automatically installs `requirements.txt` and serves the interactive Command Center live.
+### Streamlit Community Cloud Deployment Architecture
+- Cleaned star-schema datasets (`data/clean/transactions_enriched.csv`, `data/clean/quarantine_transactions.csv`) and data-quality summaries (`reports/data_quality_log.csv`) are versioned inside the repository so the deployed Streamlit app runs standalone without external database credentials.
+- **Entrypoint:** `app/streamlit_app.py` (with theme configuration in `.streamlit/config.toml` and dependencies in `requirements.txt`).
+- To deploy a mirror on [share.streamlit.io](https://share.streamlit.io), point a new app to branch `main` and main file path `app/streamlit_app.py`.
 
 ---
 
