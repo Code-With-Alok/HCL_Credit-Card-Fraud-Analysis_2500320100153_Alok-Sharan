@@ -3,6 +3,7 @@
 **HCL Training Data Analytics Project (#7 — Banking & Finance)**  
 **Author:** Alok Sharan | **Roll No.:** `2500320100153` | **Section:** `11`  
 **GitHub Repository:** [HCL_Credit-Card-Fraud-Analysis_2500320100153_Alok-Sharan](https://github.com/Code-With-Alok/HCL_Credit-Card-Fraud-Analysis_2500320100153_Alok-Sharan)  
+**Live Interactive Dashboard:** [Launch Streamlit Command Center](https://credit-card-fraud-analysis-alok-sharan.streamlit.app/)  
 **Technology Stack:** Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn), Oracle SQL & PL/SQL, SQLite, Power BI (DAX), Streamlit, Plotly, Jupyter
 
 ---
@@ -195,9 +196,9 @@ Run the scripts in Oracle SQL Developer / SQL*Plus in order:
 4. `sql/oracle_queries.sql` (includes 12 analytical queries + `SP_HIGH_RISK_CARD_AUDIT` PL/SQL procedure)
 
 ### Streamlit Community Cloud Deployment Architecture
+- **Live App URL:** [https://credit-card-fraud-analysis-alok-sharan.streamlit.app/](https://credit-card-fraud-analysis-alok-sharan.streamlit.app/)
 - Cleaned star-schema datasets (`data/clean/transactions_enriched.csv`, `data/clean/quarantine_transactions.csv`) and data-quality summaries (`reports/data_quality_log.csv`) are versioned inside the repository so the deployed Streamlit app runs standalone without external database credentials.
 - **Entrypoint:** `app/streamlit_app.py` (with theme configuration in `.streamlit/config.toml` and dependencies in `requirements.txt`).
-- To deploy a mirror on [share.streamlit.io](https://share.streamlit.io), point a new app to branch `main` and main file path `app/streamlit_app.py`.
 
 ---
 

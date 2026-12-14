@@ -126,6 +126,7 @@ def main() -> None:
         ["Attribute", "Project Specification"],
         ["HCL Catalog Topic", "Project #7: Credit Card Transaction and Fraud Pattern Analysis (Banking & Finance)"],
         ["GitHub Repository", "https://github.com/Code-With-Alok/HCL_Credit-Card-Fraud-Analysis_2500320100153_Alok-Sharan"],
+        ["Live Streamlit App", "https://credit-card-fraud-analysis-alok-sharan.streamlit.app/"],
         ["Dataset Design", "Synthetic FinGuard Star Schema (seed=42, 24 Months: 2024-2025, 25,285 raw rows)"],
         ["Technology Stack", "Python (Pandas, NumPy, Scikit-learn), Oracle SQL / PL-SQL, SQLite, Power BI, Streamlit"],
         ["Verification Status", "16/16 Pure-Python Manual Checks PASS  |  100% SQLite Star-Schema Parity"],
@@ -350,7 +351,8 @@ def main() -> None:
     story.append(Paragraph(
         "Complete source code, synthetic data generator, Oracle SQL DDL/Views/PL-SQL scripts, Jupyter Notebook, Streamlit web app, "
         "and Power BI build guide are maintained on GitHub:<br/>"
-        "<b>GitHub Repository:</b> https://github.com/Code-With-Alok/HCL_Credit-Card-Fraud-Analysis_2500320100153_Alok-Sharan<br/><br/>"
+        "<b>GitHub Repository:</b> https://github.com/Code-With-Alok/HCL_Credit-Card-Fraud-Analysis_2500320100153_Alok-Sharan<br/>"
+        "<b>Live Streamlit Dashboard:</b> https://credit-card-fraud-analysis-alok-sharan.streamlit.app/<br/><br/>"
         "<b>Prepared by:</b> Alok Sharan  |  <b>Roll No.:</b> 2500320100153  |  <b>Section:</b> 11",
         s_body
     ))
