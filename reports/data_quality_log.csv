@@ -1,0 +1,13 @@
+issue,rule_applied,rows_affected
+duplicate_txn_id,Drop duplicate txn_id rows keeping first occurrence,65
+inconsistent_channel_labels,"Strip whitespace, normalize underscores/case to 4 canonical channels",120
+inconsistent_flag_encodings,Normalize Y/Yes/True/1 -> 1 and N/no/False/0 -> 0,100
+mixed_date_formats_recoverable,Parse DD/MM/YYYY and DD-Mon-YYYY formats to ISO YYYY-MM-DD HH:MM:SS,90
+unparseable_timestamp,Quarantine to QUARANTINE_TRANSACTIONS (Timestamp Validation),20
+orphan_card_id,Quarantine to QUARANTINE_TRANSACTIONS (Referential Integrity),35
+orphan_merchant_id,Quarantine to QUARANTINE_TRANSACTIONS (Referential Integrity),25
+orphan_cardholder_id,Quarantine to QUARANTINE_TRANSACTIONS (Referential Integrity),0
+negative_or_zero_amount,Quarantine to QUARANTINE_TRANSACTIONS (Range Validation),40
+extreme_outlier_amount,Quarantine to QUARANTINE_TRANSACTIONS (Outlier Validation),20
+missing_txn_city,Impute missing txn_city from DIM_MERCHANTS.merchant_city,55
+legitimately_pending_reversed_declined,Retained valid Pending/Reversed/Declined authorizations without deletion,969

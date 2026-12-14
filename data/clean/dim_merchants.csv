@@ -1,0 +1,121 @@
+merchant_id,merchant_name,merchant_category,merchant_city,merchant_country,is_high_risk_mcc
+MER-301,Groceries_Merchant_301,Groceries,Noida,India,0
+MER-302,Fuel_Merchant_302,Fuel & Transit,Bengaluru,India,0
+MER-303,Utilities_Merchant_303,Utilities,Kolkata,India,0
+MER-304,Groceries_Merchant_304,Groceries,Noida,India,0
+MER-305,Groceries_Merchant_305,Groceries,Hyderabad,India,0
+MER-306,Dining_Merchant_306,Dining & Cafes,Hyderabad,India,0
+MER-307,Digital_Merchant_307,Digital Goods,Ahmedabad,India,1
+MER-308,Groceries_Merchant_308,Groceries,Jaipur,India,0
+MER-309,Fuel_Merchant_309,Fuel & Transit,Kolkata,India,0
+MER-310,Dining_Merchant_310,Dining & Cafes,Ahmedabad,India,0
+MER-311,Electronics_Merchant_311,Electronics,New York,USA,1
+MER-312,Digital_Merchant_312,Digital Goods,Hyderabad,India,1
+MER-313,Jewelry_Merchant_313,Jewelry & Luxury,Bengaluru,India,1
+MER-314,Dining_Merchant_314,Dining & Cafes,Mumbai,India,0
+MER-315,Groceries_Merchant_315,Groceries,Kolkata,India,0
+MER-316,Groceries_Merchant_316,Groceries,Chennai,India,0
+MER-317,Utilities_Merchant_317,Utilities,Hyderabad,India,0
+MER-318,Dining_Merchant_318,Dining & Cafes,Jaipur,India,0
+MER-319,Groceries_Merchant_319,Groceries,Pune,India,0
+MER-320,Travel_Merchant_320,Travel & Airlines,Pune,India,1
+MER-321,Groceries_Merchant_321,Groceries,Kolkata,India,0
+MER-322,Fuel_Merchant_322,Fuel & Transit,Chennai,India,0
+MER-323,Dining_Merchant_323,Dining & Cafes,Hyderabad,India,0
+MER-324,Jewelry_Merchant_324,Jewelry & Luxury,Dubai,UAE,1
+MER-325,Groceries_Merchant_325,Groceries,Pune,India,0
+MER-326,Utilities_Merchant_326,Utilities,Delhi,India,0
+MER-327,Fuel_Merchant_327,Fuel & Transit,Bengaluru,India,0
+MER-328,Fuel_Merchant_328,Fuel & Transit,Bengaluru,India,0
+MER-329,Electronics_Merchant_329,Electronics,Jaipur,India,1
+MER-330,Dining_Merchant_330,Dining & Cafes,Noida,India,0
+MER-331,Groceries_Merchant_331,Groceries,Delhi,India,0
+MER-332,Travel_Merchant_332,Travel & Airlines,Noida,India,1
+MER-333,Travel_Merchant_333,Travel & Airlines,Jaipur,India,1
+MER-334,Travel_Merchant_334,Travel & Airlines,Hyderabad,India,1
+MER-335,Dining_Merchant_335,Dining & Cafes,Bengaluru,India,0
+MER-336,Dining_Merchant_336,Dining & Cafes,Kolkata,India,0
+MER-337,Groceries_Merchant_337,Groceries,Mumbai,India,0
+MER-338,Utilities_Merchant_338,Utilities,Noida,India,0
+MER-339,Utilities_Merchant_339,Utilities,Pune,India,0
+MER-340,Utilities_Merchant_340,Utilities,Chennai,India,0
+MER-341,Dining_Merchant_341,Dining & Cafes,Mumbai,India,0
+MER-342,Utilities_Merchant_342,Utilities,Noida,India,0
+MER-343,Electronics_Merchant_343,Electronics,Jaipur,India,1
+MER-344,Groceries_Merchant_344,Groceries,Bengaluru,India,0
+MER-345,Dining_Merchant_345,Dining & Cafes,Kolkata,India,0
+MER-346,Electronics_Merchant_346,Electronics,Delhi,India,1
+MER-347,Dining_Merchant_347,Dining & Cafes,Chennai,India,0
+MER-348,Electronics_Merchant_348,Electronics,Singapore,Singapore,1
+MER-349,Digital_Merchant_349,Digital Goods,Kolkata,India,1
+MER-350,Groceries_Merchant_350,Groceries,Delhi,India,0
+MER-351,Digital_Merchant_351,Digital Goods,London,UK,1
+MER-352,Groceries_Merchant_352,Groceries,Kolkata,India,0
+MER-353,Groceries_Merchant_353,Groceries,Chennai,India,0
+MER-354,Groceries_Merchant_354,Groceries,Jaipur,India,0
+MER-355,Groceries_Merchant_355,Groceries,Kolkata,India,0
+MER-356,Digital_Merchant_356,Digital Goods,Chennai,India,1
+MER-357,Groceries_Merchant_357,Groceries,Delhi,India,0
+MER-358,Electronics_Merchant_358,Electronics,Noida,India,1
+MER-359,Electronics_Merchant_359,Electronics,Chennai,India,1
+MER-360,Dining_Merchant_360,Dining & Cafes,Hyderabad,India,0
+MER-361,Electronics_Merchant_361,Electronics,Pune,India,1
+MER-362,Utilities_Merchant_362,Utilities,Noida,India,0
+MER-363,Dining_Merchant_363,Dining & Cafes,Chennai,India,0
+MER-364,Utilities_Merchant_364,Utilities,Pune,India,0
+MER-365,Fuel_Merchant_365,Fuel & Transit,Kolkata,India,0
+MER-366,Utilities_Merchant_366,Utilities,Ahmedabad,India,0
+MER-367,Groceries_Merchant_367,Groceries,Noida,India,0
+MER-368,Utilities_Merchant_368,Utilities,Chennai,India,0
+MER-369,Digital_Merchant_369,Digital Goods,Delhi,India,1
+MER-370,Fuel_Merchant_370,Fuel & Transit,Chennai,India,0
+MER-371,Fuel_Merchant_371,Fuel & Transit,Pune,India,0
+MER-372,Digital_Merchant_372,Digital Goods,Mumbai,India,1
+MER-373,Utilities_Merchant_373,Utilities,Pune,India,0
+MER-374,Groceries_Merchant_374,Groceries,Chennai,India,0
+MER-375,Utilities_Merchant_375,Utilities,Chennai,India,0
+MER-376,Electronics_Merchant_376,Electronics,Singapore,Singapore,1
+MER-377,Electronics_Merchant_377,Electronics,Noida,India,1
+MER-378,Utilities_Merchant_378,Utilities,Kolkata,India,0
+MER-379,Dining_Merchant_379,Dining & Cafes,Delhi,India,0
+MER-380,Travel_Merchant_380,Travel & Airlines,Pune,India,1
+MER-381,Groceries_Merchant_381,Groceries,Kolkata,India,0
+MER-382,Dining_Merchant_382,Dining & Cafes,Pune,India,0
+MER-383,Utilities_Merchant_383,Utilities,Delhi,India,0
+MER-384,Groceries_Merchant_384,Groceries,Kolkata,India,0
+MER-385,Utilities_Merchant_385,Utilities,Hyderabad,India,0
+MER-386,Electronics_Merchant_386,Electronics,London,UK,1
+MER-387,Dining_Merchant_387,Dining & Cafes,Bengaluru,India,0
+MER-388,Groceries_Merchant_388,Groceries,Pune,India,0
+MER-389,Fuel_Merchant_389,Fuel & Transit,Delhi,India,0
+MER-390,Groceries_Merchant_390,Groceries,Mumbai,India,0
+MER-391,Electronics_Merchant_391,Electronics,Delhi,India,1
+MER-392,Groceries_Merchant_392,Groceries,Ahmedabad,India,0
+MER-393,Utilities_Merchant_393,Utilities,Delhi,India,0
+MER-394,Travel_Merchant_394,Travel & Airlines,Hyderabad,India,1
+MER-395,Dining_Merchant_395,Dining & Cafes,Bengaluru,India,0
+MER-396,Dining_Merchant_396,Dining & Cafes,Kolkata,India,0
+MER-397,Utilities_Merchant_397,Utilities,Jaipur,India,0
+MER-398,Fuel_Merchant_398,Fuel & Transit,Mumbai,India,0
+MER-399,Groceries_Merchant_399,Groceries,Noida,India,0
+MER-400,Fuel_Merchant_400,Fuel & Transit,Jaipur,India,0
+MER-401,Utilities_Merchant_401,Utilities,Delhi,India,0
+MER-402,Dining_Merchant_402,Dining & Cafes,Hyderabad,India,0
+MER-403,Groceries_Merchant_403,Groceries,Ahmedabad,India,0
+MER-404,Travel_Merchant_404,Travel & Airlines,New York,USA,1
+MER-405,Electronics_Merchant_405,Electronics,Chennai,India,1
+MER-406,Fuel_Merchant_406,Fuel & Transit,Mumbai,India,0
+MER-407,Groceries_Merchant_407,Groceries,Mumbai,India,0
+MER-408,Electronics_Merchant_408,Electronics,Bengaluru,India,1
+MER-409,Digital_Merchant_409,Digital Goods,Kolkata,India,1
+MER-410,Utilities_Merchant_410,Utilities,Jaipur,India,0
+MER-411,Digital_Merchant_411,Digital Goods,Kolkata,India,1
+MER-412,Fuel_Merchant_412,Fuel & Transit,Chennai,India,0
+MER-413,Digital_Merchant_413,Digital Goods,New York,USA,1
+MER-414,Electronics_Merchant_414,Electronics,Chennai,India,1
+MER-415,Digital_Merchant_415,Digital Goods,Jaipur,India,1
+MER-416,Utilities_Merchant_416,Utilities,Delhi,India,0
+MER-417,Fuel_Merchant_417,Fuel & Transit,Jaipur,India,0
+MER-418,Groceries_Merchant_418,Groceries,Mumbai,India,0
+MER-419,Groceries_Merchant_419,Groceries,Noida,India,0
+MER-420,Digital_Merchant_420,Digital Goods,Ahmedabad,India,1

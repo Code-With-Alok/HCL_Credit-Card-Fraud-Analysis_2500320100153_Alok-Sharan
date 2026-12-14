@@ -1,0 +1,62 @@
+Table Name,Column Name,Data Type,Description,Example Value,Validation Rule
+FACT_TRANSACTIONS,txn_id,VARCHAR2(20),Unique transaction ID (PK),TXN-100001,NOT NULL UNIQUE
+FACT_TRANSACTIONS,date_key,NUMBER(8),Calendar dimension FK,20250615,FK -> DIM_DATE(date_key)
+FACT_TRANSACTIONS,card_id,VARCHAR2(20),Card dimension FK,CARD-2045,FK -> DIM_CARDS(card_id)
+FACT_TRANSACTIONS,cardholder_id,VARCHAR2(20),Cardholder dimension FK,CH-1045,FK -> DIM_CARDHOLDERS(cardholder_id)
+FACT_TRANSACTIONS,merchant_id,VARCHAR2(20),Merchant dimension FK,MER-318,FK -> DIM_MERCHANTS(merchant_id)
+FACT_TRANSACTIONS,txn_timestamp,TIMESTAMP,Standardized authorization timestamp,2025-06-15 23:54:12,Valid ISO datetime
+FACT_TRANSACTIONS,txn_hour,NUMBER(2),Hour of transaction (0-23),23,CHECK (txn_hour BETWEEN 0 AND 23)
+FACT_TRANSACTIONS,txn_month,VARCHAR2(7),Calendar month YYYY-MM,2025-06,NOT NULL
+FACT_TRANSACTIONS,is_midnight_window,NUMBER(1),Midnight risk window 00:00-04:59 flag,1,CHECK (is_midnight_window IN (0,1))
+FACT_TRANSACTIONS,channel,VARCHAR2(25),Standardized payment channel,Online E-Com,IN ('Online E-Com','POS Chip','Contactless','Mobile Wallet')
+FACT_TRANSACTIONS,txn_city,VARCHAR2(40),Transaction city (imputed if null),Mumbai,NOT NULL
+FACT_TRANSACTIONS,txn_country,VARCHAR2(40),Transaction country,India,NOT NULL
+FACT_TRANSACTIONS,amount,NUMBER(12,2),Transaction amount in INR,14500.00,CHECK (amount > 0 AND amount <= 5000000)
+FACT_TRANSACTIONS,txn_status,VARCHAR2(15),Authorization status,Approved,IN ('Approved','Declined','Pending','Reversed')
+FACT_TRANSACTIONS,is_international,NUMBER(1),Cross-border flag,0,CHECK (is_international IN (0,1))
+FACT_TRANSACTIONS,is_fraud,NUMBER(1),Confirmed fraud ground-truth label,1,CHECK (is_fraud IN (0,1))
+FACT_TRANSACTIONS,flag_velocity,NUMBER(1),Rule 1 velocity burst flag,1,CHECK (flag_velocity IN (0,1))
+FACT_TRANSACTIONS,flag_high_amount,NUMBER(1),Rule 2 high-amount anomaly flag,0,CHECK (flag_high_amount IN (0,1))
+FACT_TRANSACTIONS,flag_midnight_risk,NUMBER(1),Rule 3 midnight high-risk online flag,1,CHECK (flag_midnight_risk IN (0,1))
+FACT_TRANSACTIONS,flag_geo_jump,NUMBER(1),Rule 4 impossible travel geo-jump flag,0,CHECK (flag_geo_jump IN (0,1))
+FACT_TRANSACTIONS,rule_score,NUMBER(1),Sum of triggered rules (0-4),2,CHECK (rule_score BETWEEN 0 AND 4)
+FACT_TRANSACTIONS,is_flagged,NUMBER(1),Combined alert indicator,1,CHECK (is_flagged IN (0,1))
+FACT_TRANSACTIONS,risk_tier,VARCHAR2(15),Alert tier Low/High/Critical,Critical,IN ('Low','High','Critical')
+DIM_CARDHOLDERS,cardholder_id,VARCHAR2(20),Cardholder PK,CH-1001,NOT NULL UNIQUE
+DIM_CARDHOLDERS,full_name_masked,VARCHAR2(50),Masked customer name,Cardholder_1001,NOT NULL
+DIM_CARDHOLDERS,age_band,VARCHAR2(10),Age bracket,26-35,NOT NULL
+DIM_CARDHOLDERS,income_band,VARCHAR2(15),Annual income band,5L-10L,NOT NULL
+DIM_CARDHOLDERS,home_city,VARCHAR2(40),Home city,Mumbai,NOT NULL
+DIM_CARDHOLDERS,home_region,VARCHAR2(15),Home geographic region,West,NOT NULL
+DIM_CARDHOLDERS,tenure_months,NUMBER(4),Relationship tenure in months,48,CHECK (tenure_months > 0)
+DIM_CARDHOLDERS,risk_segment,VARCHAR2(15),Underwriting risk tier,Low,IN ('Low','Medium','High')
+DIM_CARDS,card_id,VARCHAR2(20),Card PK,CARD-2001,NOT NULL UNIQUE
+DIM_CARDS,cardholder_id,VARCHAR2(20),Owner cardholder FK,CH-1001,FK -> DIM_CARDHOLDERS
+DIM_CARDS,card_tier,VARCHAR2(15),Card product tier,Gold,IN ('Classic','Gold','Platinum','Signature')
+DIM_CARDS,network,VARCHAR2(15),Payment network,Visa,IN ('Visa','Mastercard','RuPay')
+DIM_CARDS,credit_limit,NUMBER(12,2),Credit limit in INR,150000,CHECK (credit_limit > 0)
+DIM_CARDS,issue_date,DATE,Card issuance date,2022-05-10,NOT NULL
+DIM_CARDS,card_status,VARCHAR2(15),Card lifecycle state,Active,IN ('Active','Blocked','Expired')
+DIM_MERCHANTS,merchant_id,VARCHAR2(20),Merchant PK,MER-301,NOT NULL UNIQUE
+DIM_MERCHANTS,merchant_name,VARCHAR2(60),Synthetic merchant name,Electronics_Merchant_301,NOT NULL
+DIM_MERCHANTS,merchant_category,VARCHAR2(30),Merchant category (MCC),Electronics,NOT NULL
+DIM_MERCHANTS,merchant_city,VARCHAR2(40),Merchant city,Delhi,NOT NULL
+DIM_MERCHANTS,merchant_country,VARCHAR2(40),Merchant country,India,NOT NULL
+DIM_MERCHANTS,is_high_risk_mcc,NUMBER(1),High-risk MCC indicator,1,CHECK (is_high_risk_mcc IN (0,1))
+DIM_DATE,date_key,NUMBER(8),Date surrogate PK,20250615,NOT NULL UNIQUE
+DIM_DATE,full_date,DATE,Calendar date,2025-06-15,NOT NULL UNIQUE
+DIM_DATE,year,NUMBER(4),Calendar year,2025,NOT NULL
+DIM_DATE,quarter,VARCHAR2(2),Calendar quarter,Q2,IN ('Q1','Q2','Q3','Q4')
+DIM_DATE,month_num,NUMBER(2),Month number (1-12),6,CHECK (month_num BETWEEN 1 AND 12)
+DIM_DATE,month_name,VARCHAR2(3),Three-letter month name,Jun,NOT NULL
+DIM_DATE,day_of_week,VARCHAR2(3),Three-letter weekday name,Sun,NOT NULL
+DIM_DATE,is_weekend,NUMBER(1),Weekend indicator,1,CHECK (is_weekend IN (0,1))
+QUARANTINE_TRANSACTIONS,quarantine_id,VARCHAR2(20),Quarantine PK,Q-1,NOT NULL UNIQUE
+QUARANTINE_TRANSACTIONS,raw_txn_id,VARCHAR2(30),Raw transaction ID,TXN-125005,Preserved raw value
+QUARANTINE_TRANSACTIONS,raw_card_id,VARCHAR2(30),Raw card ID,CARD-9901,Preserved raw value
+QUARANTINE_TRANSACTIONS,raw_merchant_id,VARCHAR2(30),Raw merchant ID,MER-301,Preserved raw value
+QUARANTINE_TRANSACTIONS,raw_timestamp,VARCHAR2(40),Raw timestamp string,INVALID_TS_99/99,Preserved raw value
+QUARANTINE_TRANSACTIONS,raw_amount,VARCHAR2(30),Raw amount string,-450.00,Preserved raw value
+QUARANTINE_TRANSACTIONS,raw_channel,VARCHAR2(30),Raw channel string,POS Chip,Preserved raw value
+QUARANTINE_TRANSACTIONS,quarantine_reason,VARCHAR2(50),Defect category,orphan_card_id,NOT NULL
+QUARANTINE_TRANSACTIONS,detected_stage,VARCHAR2(40),Validation step that flagged row,Referential Integrity,NOT NULL

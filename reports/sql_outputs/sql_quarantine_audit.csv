@@ -1,0 +1,6 @@
+quarantine_reason,detected_stage,quarantined_rows
+negative_or_zero_amount,Range Validation,40
+orphan_card_id,Referential Integrity,35
+orphan_merchant_id,Referential Integrity,25
+extreme_outlier_amount,Outlier Validation,20
+unparseable_timestamp,Timestamp Validation,20

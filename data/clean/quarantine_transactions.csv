@@ -1,0 +1,141 @@
+quarantine_id,raw_txn_id,raw_card_id,raw_merchant_id,raw_timestamp,raw_amount,raw_channel,quarantine_reason,detected_stage
+Q-1,TXN-125205,CARD-2125,MER-305,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-2,TXN-125204,CARD-2123,MER-304,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-3,TXN-125206,CARD-2126,MER-306,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-4,TXN-125220,CARD-2141,MER-320,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-5,TXN-125211,CARD-2132,MER-311,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-6,TXN-125209,CARD-2130,MER-309,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-7,TXN-125218,CARD-2139,MER-318,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-8,TXN-125208,CARD-2129,MER-308,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-9,TXN-125212,CARD-2133,MER-312,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-10,TXN-125213,CARD-2134,MER-313,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-11,TXN-125207,CARD-2128,MER-307,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-12,TXN-125215,CARD-2136,MER-315,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-13,TXN-125214,CARD-2135,MER-314,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-14,TXN-125216,CARD-2137,MER-316,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-15,TXN-125210,CARD-2131,MER-310,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-16,TXN-125219,CARD-2140,MER-319,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-17,TXN-125203,CARD-2122,MER-303,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-18,TXN-125201,CARD-2120,MER-301,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-19,TXN-125217,CARD-2138,MER-317,INVALID_TS_99/99,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-20,TXN-125202,CARD-2121,MER-302,,950.0,Contactless,unparseable_timestamp,Timestamp Validation
+Q-21,TXN-125097,CARD-9916,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-22,TXN-125083,CARD-9902,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-23,TXN-125098,CARD-9917,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-24,TXN-125081,CARD-9900,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-25,TXN-125112,CARD-9931,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-26,TXN-125082,CARD-9901,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-27,TXN-125084,CARD-9903,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-28,TXN-125110,CARD-9929,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-29,TXN-125088,CARD-9907,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-30,TXN-125108,CARD-9927,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-31,TXN-125113,CARD-9932,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-32,TXN-125100,CARD-9919,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-33,TXN-125109,CARD-9928,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-34,TXN-125092,CARD-9911,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-35,TXN-125101,CARD-9920,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-36,TXN-125089,CARD-9908,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-37,TXN-125085,CARD-9904,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-38,TXN-125091,CARD-9910,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-39,TXN-125104,CARD-9923,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-40,TXN-125087,CARD-9906,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-41,TXN-125086,CARD-9905,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-42,TXN-125102,CARD-9921,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-43,TXN-125103,CARD-9922,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-44,TXN-125095,CARD-9914,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-45,TXN-125107,CARD-9926,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-46,TXN-125115,CARD-9934,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-47,TXN-125105,CARD-9924,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-48,TXN-125106,CARD-9925,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-49,TXN-125096,CARD-9915,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-50,TXN-125090,CARD-9909,MER-301,14-May-2025 14:22,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-51,TXN-125093,CARD-9912,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-52,TXN-125099,CARD-9918,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-53,TXN-125094,CARD-9913,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-54,TXN-125111,CARD-9930,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-55,TXN-125114,CARD-9933,MER-301,2025-05-14 14:22:10,3250.0,Online E-Com,orphan_card_id,Referential Integrity
+Q-56,TXN-125123,CARD-2008,MER-9907,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-57,TXN-125121,CARD-2006,MER-9905,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-58,TXN-125136,CARD-2021,MER-9920,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-59,TXN-125139,CARD-2025,MER-9923,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-60,TXN-125131,CARD-2016,MER-9915,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-61,TXN-125117,CARD-2002,MER-9901,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-62,TXN-125122,CARD-2007,MER-9906,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-63,TXN-125127,CARD-2012,MER-9911,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-64,TXN-125140,CARD-2028,MER-9924,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-65,TXN-125116,CARD-2001,MER-9900,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-66,TXN-125119,CARD-2004,MER-9903,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-67,TXN-125129,CARD-2014,MER-9913,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-68,TXN-125138,CARD-2024,MER-9922,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-69,TXN-125128,CARD-2013,MER-9912,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-70,TXN-125125,CARD-2010,MER-9909,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-71,TXN-125132,CARD-2017,MER-9916,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-72,TXN-125118,CARD-2003,MER-9902,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-73,TXN-125130,CARD-2015,MER-9914,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-74,TXN-125126,CARD-2011,MER-9910,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-75,TXN-125135,CARD-2020,MER-9919,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-76,TXN-125124,CARD-2009,MER-9908,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-77,TXN-125120,CARD-2005,MER-9904,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-78,TXN-125134,CARD-2019,MER-9918,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-79,TXN-125137,CARD-2022,MER-9921,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-80,TXN-125133,CARD-2018,MER-9917,2025-06-18 11:05:30,1850.0,POS Chip,orphan_merchant_id,Referential Integrity
+Q-81,TXN-125142,CARD-2036,MER-302,2025-07-10 16:40:00,-2390.72,POS Chip,negative_or_zero_amount,Range Validation
+Q-82,TXN-125152,CARD-2047,MER-312,2025-07-10 16:40:00,-1341.39,POS Chip,negative_or_zero_amount,Range Validation
+Q-83,TXN-125168,CARD-2065,MER-328,2025-07-10 16:40:00,-1637.31,POS Chip,negative_or_zero_amount,Range Validation
+Q-84,TXN-125167,CARD-2064,MER-327,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-85,TXN-125151,CARD-2046,MER-311,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-86,TXN-125154,CARD-2049,MER-314,2025-07-10 16:40:00,-1827.44,POS Chip,negative_or_zero_amount,Range Validation
+Q-87,TXN-125172,CARD-2069,MER-332,2025-07-10 16:40:00,-1836.03,POS Chip,negative_or_zero_amount,Range Validation
+Q-88,TXN-125156,CARD-2052,MER-316,2025-07-10 16:40:00,-1943.09,POS Chip,negative_or_zero_amount,Range Validation
+Q-89,TXN-125180,CARD-2079,MER-340,2025-07-10 16:40:00,-434.82,POS Chip,negative_or_zero_amount,Range Validation
+Q-90,TXN-125179,CARD-2077,MER-339,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-91,TXN-125143,CARD-2038,MER-303,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-92,TXN-125177,CARD-2075,MER-337,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-93,TXN-125176,CARD-2074,MER-336,2025-07-10 16:40:00,-1273.6,POS Chip,negative_or_zero_amount,Range Validation
+Q-94,TXN-125155,CARD-2051,MER-315,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-95,TXN-125163,CARD-2059,MER-323,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-96,TXN-125178,CARD-2076,MER-338,2025-07-10 16:40:00,-1103.7,POS Chip,negative_or_zero_amount,Range Validation
+Q-97,TXN-125153,CARD-2048,MER-313,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-98,TXN-125162,CARD-2058,MER-322,2025-07-10 16:40:00,-2463.72,POS Chip,negative_or_zero_amount,Range Validation
+Q-99,TXN-125175,CARD-2072,MER-335,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-100,TXN-125166,CARD-2062,MER-326,2025-07-10 16:40:00,-2376.05,POS Chip,negative_or_zero_amount,Range Validation
+Q-101,TXN-125164,CARD-2060,MER-324,2025-07-10 16:40:00,-676.51,POS Chip,negative_or_zero_amount,Range Validation
+Q-102,TXN-125171,CARD-2068,MER-331,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-103,TXN-125147,CARD-2042,MER-307,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-104,TXN-125146,CARD-2041,MER-306,2025-07-10 16:40:00,-1435.69,POS Chip,negative_or_zero_amount,Range Validation
+Q-105,TXN-125144,CARD-2039,MER-304,2025-07-10 16:40:00,-1085.77,POS Chip,negative_or_zero_amount,Range Validation
+Q-106,TXN-125159,CARD-2055,MER-319,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-107,TXN-125170,CARD-2067,MER-330,2025-07-10 16:40:00,-2374.95,POS Chip,negative_or_zero_amount,Range Validation
+Q-108,TXN-125158,CARD-2054,MER-318,2025-07-10 16:40:00,-847.06,POS Chip,negative_or_zero_amount,Range Validation
+Q-109,TXN-125157,CARD-2053,MER-317,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-110,TXN-125161,CARD-2057,MER-321,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-111,TXN-125174,CARD-2071,MER-334,2025-07-10 16:40:00,-1761.51,POS Chip,negative_or_zero_amount,Range Validation
+Q-112,TXN-125173,CARD-2070,MER-333,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-113,TXN-125165,CARD-2061,MER-325,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-114,TXN-125141,CARD-2035,MER-301,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-115,TXN-125149,CARD-2044,MER-309,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-116,TXN-125160,CARD-2056,MER-320,2025-07-10 16:40:00,-296.08,POS Chip,negative_or_zero_amount,Range Validation
+Q-117,TXN-125150,CARD-2045,MER-310,2025-07-10 16:40:00,-980.67,POS Chip,negative_or_zero_amount,Range Validation
+Q-118,TXN-125169,CARD-2066,MER-329,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-119,TXN-125145,CARD-2040,MER-305,2025-07-10 16:40:00,0.0,POS Chip,negative_or_zero_amount,Range Validation
+Q-120,TXN-125148,CARD-2043,MER-308,2025-07-10 16:40:00,-414.59,POS Chip,negative_or_zero_amount,Range Validation
+Q-121,TXN-125195,CARD-2104,MER-315,2025-08-21 12:15:00,65903926.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-122,TXN-125184,CARD-2093,MER-304,2025-08-21 12:15:00,27455133.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-123,TXN-125188,CARD-2097,MER-308,2025-08-21 12:15:00,97704626.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-124,TXN-125189,CARD-2098,MER-309,2025-08-21 12:15:00,49812755.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-125,TXN-125182,CARD-2091,MER-302,2025-08-21 12:15:00,61917164.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-126,TXN-125192,CARD-2101,MER-312,2025-08-21 12:15:00,70965164.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-127,TXN-125186,CARD-2095,MER-306,2025-08-21 12:15:00,49934569.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-128,TXN-125181,CARD-2090,MER-301,2025-08-21 12:15:00,15347561.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-129,TXN-125185,CARD-2094,MER-305,2025-08-21 12:15:00,95810799.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-130,TXN-125200,CARD-2109,MER-320,2025-08-21 12:15:00,31118225.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-131,TXN-125190,CARD-2099,MER-310,2025-08-21 12:15:00,38747489.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-132,TXN-125194,CARD-2103,MER-314,2025-08-21 12:15:00,62043036.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-133,TXN-125183,CARD-2092,MER-303,2025-08-21 12:15:00,26895959.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-134,TXN-125191,CARD-2100,MER-311,2025-08-21 12:15:00,65462512.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-135,TXN-125198,CARD-2107,MER-318,2025-08-21 12:15:00,24682352.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-136,TXN-125199,CARD-2108,MER-319,2025-08-21 12:15:00,65722100.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-137,TXN-125187,CARD-2096,MER-307,2025-08-21 12:15:00,39169538.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-138,TXN-125196,CARD-2105,MER-316,2025-08-21 12:15:00,15253538.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-139,TXN-125193,CARD-2102,MER-313,2025-08-21 12:15:00,32876314.0,Online E-Com,extreme_outlier_amount,Outlier Validation
+Q-140,TXN-125197,CARD-2106,MER-317,2025-08-21 12:15:00,51026564.0,Online E-Com,extreme_outlier_amount,Outlier Validation

@@ -1,0 +1,5 @@
+channel,total_txns,fraud_txns,fraud_rate_pct,total_volume_inr,fraud_exposure_inr
+Online E-Com,6938,295,4.25,34171374.95,8252205.25
+Mobile Wallet,3830,81,2.11,11508436.2,1288227.47
+Contactless,6017,107,1.78,11886740.21,294216.32
+POS Chip,8295,117,1.41,24387347.23,5119610.1

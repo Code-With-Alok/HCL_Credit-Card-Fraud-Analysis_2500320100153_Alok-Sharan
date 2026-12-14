@@ -1,0 +1,17 @@
+check_name,pandas_value,pure_python_value,status
+Clean Transaction Count,25080.0,25080.0,PASS
+Confirmed Fraud Count,600.0,600.0,PASS
+Overall Fraud Rate %,2.39,2.39,PASS
+Total Transaction Volume (INR),81953898.59,81953898.59,PASS
+Quarantined Row Count,140.0,140.0,PASS
+Row Reconciliation (Raw = Clean + Dup + Quar),25285.0,25285.0,PASS
+Ensemble Precision %,53.12,53.12,PASS
+Ensemble Recall %,82.17,82.17,PASS
+Midnight Window Fraud Count (00-04h),259.0,259.0,PASS
+Channel Fraud Rate % (Online E-Com),4.25,4.25,PASS
+Channel Fraud Rate % (POS Chip),1.41,1.41,PASS
+Channel Fraud Rate % (Contactless),1.78,1.78,PASS
+Channel Fraud Rate % (Mobile Wallet),2.11,2.11,PASS
+Category Fraud Rate % (Jewelry & Luxury),5.9,5.9,PASS
+Category Fraud Rate % (Electronics),7.06,7.06,PASS
+Category Fraud Rate % (Digital Goods),6.19,6.19,PASS

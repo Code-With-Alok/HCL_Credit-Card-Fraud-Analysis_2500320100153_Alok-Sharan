@@ -1,0 +1,69 @@
+// ============================================================================
+// Power BI DAX Measures — Credit Card Transaction and Fraud Pattern Analysis
+// Target Table: fact_transactions (create ONE measure per New measure click)
+// ============================================================================
+
+Clean Transactions = COUNTROWS(fact_transactions)
+
+Confirmed Fraud Count = SUM(fact_transactions[is_fraud])
+
+Fraud Rate % =
+DIVIDE([Confirmed Fraud Count], [Clean Transactions], 0) * 100
+
+Total Transaction Volume = SUM(fact_transactions[amount])
+
+Gross Fraud Exposure =
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[is_fraud] = 1
+)
+
+Fraud Value Share % =
+DIVIDE([Gross Fraud Exposure], [Total Transaction Volume], 0) * 100
+
+Flagged Transactions = SUM(fact_transactions[is_flagged])
+
+True Positives =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[is_fraud] = 1,
+    fact_transactions[is_flagged] = 1
+)
+
+False Positives =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[is_fraud] = 0,
+    fact_transactions[is_flagged] = 1
+)
+
+Rule Precision % =
+DIVIDE([True Positives], [Flagged Transactions], 0) * 100
+
+Rule Recall % =
+DIVIDE([True Positives], [Confirmed Fraud Count], 0) * 100
+
+Prevented Fraud Exposure =
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[is_fraud] = 1,
+    fact_transactions[is_flagged] = 1
+)
+
+Average Transaction Amount = AVERAGE(fact_transactions[amount])
+
+Previous Month Fraud Exposure =
+CALCULATE(
+    [Gross Fraud Exposure],
+    DATEADD(dim_date[full_date], -1, MONTH)
+)
+
+MoM Fraud Exposure Growth % =
+DIVIDE(
+    [Gross Fraud Exposure] - [Previous Month Fraud Exposure],
+    [Previous Month Fraud Exposure],
+    0
+) * 100
+
+// Target Table: quarantine_transactions
+Quarantined Rows = COUNTROWS(quarantine_transactions)

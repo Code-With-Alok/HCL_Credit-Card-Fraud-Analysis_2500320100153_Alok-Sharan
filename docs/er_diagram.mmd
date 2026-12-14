@@ -1,0 +1,80 @@
+erDiagram
+    DIM_CARDHOLDERS ||--o{ DIM_CARDS : "owns"
+    DIM_CARDHOLDERS ||--o{ FACT_TRANSACTIONS : "initiates"
+    DIM_CARDS ||--o{ FACT_TRANSACTIONS : "used_in"
+    DIM_MERCHANTS ||--o{ FACT_TRANSACTIONS : "receives"
+    DIM_DATE ||--o{ FACT_TRANSACTIONS : "occurs_on"
+
+    DIM_CARDHOLDERS {
+        varchar2 cardholder_id PK
+        varchar2 full_name_masked
+        varchar2 age_band
+        varchar2 income_band
+        varchar2 home_city
+        varchar2 home_region
+        number tenure_months
+        varchar2 risk_segment
+    }
+    DIM_CARDS {
+        varchar2 card_id PK
+        varchar2 cardholder_id FK
+        varchar2 card_tier
+        varchar2 network
+        number credit_limit
+        date issue_date
+        varchar2 card_status
+    }
+    DIM_MERCHANTS {
+        varchar2 merchant_id PK
+        varchar2 merchant_name
+        varchar2 merchant_category
+        varchar2 merchant_city
+        varchar2 merchant_country
+        number is_high_risk_mcc
+    }
+    DIM_DATE {
+        number date_key PK
+        date full_date
+        number year
+        varchar2 quarter
+        number month_num
+        varchar2 month_name
+        varchar2 day_of_week
+        number is_weekend
+    }
+    FACT_TRANSACTIONS {
+        varchar2 txn_id PK
+        number date_key FK
+        varchar2 card_id FK
+        varchar2 cardholder_id FK
+        varchar2 merchant_id FK
+        timestamp txn_timestamp
+        number txn_hour
+        varchar2 txn_month
+        number is_midnight_window
+        varchar2 channel
+        varchar2 txn_city
+        varchar2 txn_country
+        number amount
+        varchar2 txn_status
+        number is_international
+        number is_fraud
+        number flag_velocity
+        number flag_high_amount
+        number flag_midnight_risk
+        number flag_geo_jump
+        number rule_score
+        number is_flagged
+        varchar2 risk_tier
+    }
+    QUARANTINE_TRANSACTIONS {
+        varchar2 quarantine_id PK
+        varchar2 raw_txn_id
+        varchar2 raw_card_id
+        varchar2 raw_merchant_id
+        varchar2 raw_timestamp
+        varchar2 raw_amount
+        varchar2 raw_channel
+        varchar2 quarantine_reason
+        varchar2 detected_stage
+    }

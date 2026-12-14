@@ -1,0 +1,11 @@
+issue,rows_injected
+missing_region,60
+device_normalized,60
+invalid_timestamp,30
+invalid_page,20
+invalid_device,20
+missing_visitor,20
+invalid_revenue,20
+invalid_event_type,20
+bot_traffic,1200
+duplicate_event,100

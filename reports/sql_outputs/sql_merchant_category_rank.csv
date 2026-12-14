@@ -1,0 +1,9 @@
+merchant_category,is_high_risk_mcc,total_txns,fraud_txns,fraud_rate_pct,fraud_exposure_inr,risk_rank
+Electronics,1,3243,229,7.06,6499947.84,1
+Digital Goods,1,2538,157,6.19,5052073.39,2
+Jewelry & Luxury,1,390,23,5.9,627038.61,3
+Travel & Airlines,1,1559,84,5.39,2480982.98,4
+Fuel & Transit,0,2861,24,0.84,69786.6,5
+Utilities,0,4364,33,0.76,87810.86,6
+Dining & Cafes,0,3939,24,0.61,64754.59,7
+Groceries,0,6186,26,0.42,71864.27,8

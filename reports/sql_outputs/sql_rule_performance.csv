@@ -1,0 +1,6 @@
+rule_name,tp,fp,fn,precision_pct,recall_pct
+Rule 1: Rapid Velocity Burst (15m),178,0,422,100.0,29.67
+Rule 2: High-Amount Spend Spike,378,399,222,48.65,63.0
+Rule 3: Midnight High-Risk Online,208,25,392,89.27,34.67
+Rule 4: Impossible Travel Geo-Jump,86,21,514,80.37,14.33
+Combined Ensemble (>= 1 Rule),493,435,107,53.13,82.17

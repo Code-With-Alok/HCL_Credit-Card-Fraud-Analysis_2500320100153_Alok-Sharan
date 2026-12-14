@@ -1,0 +1,6 @@
+rule_name,true_positives,false_positives,false_negatives,true_negatives,flagged_total,precision_pct,recall_pct,f1_score_pct,false_positive_rate_pct,prevented_fraud_inr
+Rule 1: Rapid Velocity Burst (15m),178,0,422,24480,178,100.0,29.67,45.76,0.0,2977304.48
+Rule 2: High-Amount Spend Spike,378,399,222,24081,777,48.65,63.0,54.9,1.63,13375930.45
+Rule 3: Midnight High-Risk Online,208,25,392,24455,233,89.27,34.67,49.94,0.1,4854424.12
+Rule 4: Impossible Travel Geo-Jump,86,21,514,24459,107,80.37,14.33,24.32,0.09,1750936.95
+Combined Ensemble (>= 1 Rule),493,435,107,24045,928,53.12,82.17,64.53,1.78,14660042.82

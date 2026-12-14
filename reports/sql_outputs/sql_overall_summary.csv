@@ -1,0 +1,2 @@
+clean_transactions,confirmed_fraud_count,fraud_rate_pct,total_volume_inr,gross_fraud_exposure_inr,flagged_transactions,true_positives,false_positives,false_negatives
+25080,600,2.39,81953898.59,14954259.14,928,493,435,107

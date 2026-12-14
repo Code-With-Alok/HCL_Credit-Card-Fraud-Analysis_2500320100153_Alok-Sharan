@@ -1,0 +1,28 @@
+======================================================================
+DATA QUALITY & RECONCILIATION REPORT - CREDIT CARD FRAUD ANALYSIS
+======================================================================
+Raw Transactions Loaded        : 25,285
+Exact Duplicate TXN_ID Removed : 65
+Quarantined Invalid Rows       : 140 (0.55%)
+Clean Transactions Retained    : 25,080
+Reconciliation Check           : 25,285 == 25,285 (EXACT MATCH)
+
+--- Cleaning & Quarantine Breakdown ---
+  - duplicate_txn_id                       :    65 | Drop duplicate txn_id rows keeping first occurrence
+  - inconsistent_channel_labels            :   120 | Strip whitespace, normalize underscores/case to 4 canonical channels
+  - inconsistent_flag_encodings            :   100 | Normalize Y/Yes/True/1 -> 1 and N/no/False/0 -> 0
+  - mixed_date_formats_recoverable         :    90 | Parse DD/MM/YYYY and DD-Mon-YYYY formats to ISO YYYY-MM-DD HH:MM:SS
+  - unparseable_timestamp                  :    20 | Quarantine to QUARANTINE_TRANSACTIONS (Timestamp Validation)
+  - orphan_card_id                         :    35 | Quarantine to QUARANTINE_TRANSACTIONS (Referential Integrity)
+  - orphan_merchant_id                     :    25 | Quarantine to QUARANTINE_TRANSACTIONS (Referential Integrity)
+  - orphan_cardholder_id                   :     0 | Quarantine to QUARANTINE_TRANSACTIONS (Referential Integrity)
+  - negative_or_zero_amount                :    40 | Quarantine to QUARANTINE_TRANSACTIONS (Range Validation)
+  - extreme_outlier_amount                 :    20 | Quarantine to QUARANTINE_TRANSACTIONS (Outlier Validation)
+  - missing_txn_city                       :    55 | Impute missing txn_city from DIM_MERCHANTS.merchant_city
+  - legitimately_pending_reversed_declined :   969 | Retained valid Pending/Reversed/Declined authorizations without deletion
+
+--- Fraud Summary & Rule Performance ---
+Confirmed Frauds : 600 / 25,080 (2.39%)
+Gross Exposure   : Rs. 14,954,259.14 (18.25% of Rs. 81,953,898.59)
+Ensemble Rules   : Precision=53.12%, Recall=82.17%, F1=64.53%
+Manual Check     : 16/16 PASS
