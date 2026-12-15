@@ -1,22 +1,17 @@
-"""Run the complete Credit Card Fraud Analysis pipeline from the repository root."""
+"""Re-run the verified fraud analytics core using the bundled raw CSVs.
 
+This does not regenerate synthetic raw data, charts, ML benchmarks or media.
+The original generator and chart-building scripts still require recovery.
+"""
 from pathlib import Path
 import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent
-SCRIPTS = [
-    "generate_data.py",
-    "clean_analyze.py",
-    "verify_sqlite_parity.py",
-    "analyze_data.py",
-    "build_notebook.py",
-    "build_report_pdf.py",
-    "build_demo_video.py",
-]
 
 if __name__ == "__main__":
-    for script in SCRIPTS:
-        print(f"\n=== Running scripts/{script} ===")
-        subprocess.run([sys.executable, str(ROOT / "scripts" / script)], check=True, cwd=ROOT)
-    print("\nAll pipeline stages completed successfully!")
+    for script in ("clean_analyze.py", "verify_sqlite_parity.py"):
+        print(f"\n=== Running scripts/{script} ===", flush=True)
+        subprocess.run([sys.executable, str(ROOT / "scripts" / script)], cwd=ROOT, check=True)
+    print("\nVerified analytics core completed successfully using existing raw data.")
+    print("Raw generation, chart/ML rebuilding and media export were not run.")
