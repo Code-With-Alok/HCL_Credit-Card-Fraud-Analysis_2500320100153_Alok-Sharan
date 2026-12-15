@@ -1,11 +1,12 @@
-issue,rows_injected
-missing_region,60
-device_normalized,60
-invalid_timestamp,30
-invalid_page,20
-invalid_device,20
-missing_visitor,20
-invalid_revenue,20
-invalid_event_type,20
-bot_traffic,1200
-duplicate_event,100
+issue,rows_injected,expected_action
+duplicate_txn_id,65,Deduplicate keeping first occurrence
+orphan_card_id,35,Quarantine due to missing FK in DIM_CARDS
+orphan_merchant_id,25,Quarantine due to missing FK in DIM_MERCHANTS
+negative_or_zero_amount,40,Quarantine due to invalid amount <= 0
+extreme_outlier_amount,20,"Quarantine corrupted amount > 5,000,000"
+unparseable_timestamp,20,Quarantine invalid or missing timestamp
+mixed_date_formats_recoverable,90,Parse and standardize to ISO YYYY-MM-DD HH:MM:SS
+inconsistent_channel_labels,120,Strip whitespace and normalize to canonical channel labels
+inconsistent_flag_encodings,100,Map Y/Yes/True/1 -> 1 and N/no/False/0 -> 0
+missing_txn_city,55,Impute from merchant_city or Unknown without dropping
+legitimately_pending_reversed_declined,971,Retain valid non-approved rows; do not treat as errors
